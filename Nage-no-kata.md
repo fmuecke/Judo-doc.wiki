@@ -1,7 +1,7 @@
 **Technikbeschreibung und Prinzipienausarbeitung**
 <small>Basierend auf: Kodokan Kata Textbook (2015), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024), Florian Mücke (Juli 2025)</small>
 
-## Einleitung
+# Einleitung
 
 Die **Nage-no-Kata** (形 der Würfe) ist eine der traditionellen Kodokan-Kata des Judo und dient dem **systematischen Studium der Prinzipien des Werfens**.  
 Sie demonstriert exemplarisch **fünf Gruppen von Wurftechniken** mit je drei Techniken – geordnet nach dem jeweils dominanten Wirkmechanismus: Hände, Hüfte, Beine, Rücklage oder Seitenlage.
@@ -11,12 +11,14 @@ Die Nage-no-Kata ist ein **zentraler Bestandteil der Dan-Prüfungen** und bildet
 
 <div style="break-after:page"></div>
 
-## Gruppe 1️⃣: Te-waza (Handtechniken)
+# Gruppe 1️⃣: Te-waza (Handtechniken)
 
 Diese erste Gruppe demonstriert drei Wurftechniken, bei denen die Hauptarbeit durch Toris Arme erfolgt. Sie veranschaulichen die Prinzipien des Ziehens, Umlenkens und Führens im Sinne von Ju, ohne dominanten Einsatz von Hüfte oder Bein.
 
 
-### 🥋 1. Uki-otoshi (浮落 – „Fallzug“)
+## 🥋 1. Uki-otoshi
+
+浮落 – „Fallzug“
 
 **🎯 Wirkprinzip:**  
 Uke verliert durch eigenes Vorwärtsmoment das Gleichgewicht – Tori nutzt den Impuls durch Zug und Nachgeben zur Kontrolle.
@@ -38,7 +40,9 @@ Uke verliert durch eigenes Vorwärtsmoment das Gleichgewicht – Tori nutzt den 
 - Linke Seite gleichwertig
 
 
-### 🥋 2. Seoi-nage (背負投 – „Schulterwurf“)
+### 🥋 2. Seoi-nage
+
+背負投 – „Schulterwurf“
 
 **🎯 Wirkprinzip:**  
 Ein Angriff wird durch Körperdrehung und Rückenkontakt aufgenommen und über eine stabile Achse geworfen.
@@ -59,9 +63,11 @@ Ein Angriff wird durch Körperdrehung und Rückenkontakt aufgenommen und über e
 - Symmetrisch
 
 
-### 🥋 3. Kata-guruma (肩車 – „Schulterrad“)
+### 🥋 3. Kata-guruma
 
-**🎯 Wirkprinzip:**  
+肩車 – „Schulterrad“
+
+ **🎯 Wirkprinzip:**  
 Tori nutzt das eigene Zentrum und Beinkraft, um Uke über die Schulterachse diagonal zu heben und zu führen.
 
 **▶️ Ausführung:**  
