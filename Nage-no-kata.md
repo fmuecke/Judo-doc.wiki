@@ -1,33 +1,5 @@
-# Nage-no-Kata – Skript
-
 **Technikbeschreibung und Prinzipienausarbeitung**
 <small>Basierend auf: Kodokan Kata Textbook (2015), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024), Florian Mücke (Juli 2025)</small>
-
-## 📑 Inhaltsverzeichnis
-
-- [Einleitung](#einleitung)
-- [Gruppe 1️⃣: Te-waza (Handtechniken)](#gruppe-1-te-waza-handtechniken)
-  - [Uki-otoshi](#1-uki-otoshi--fallzug)
-  - [Seoi-nage](#2-seoi-nage--schulterwurf)
-  - [Kata-guruma](#3-kata-guruma--schulterrad)
-- [Gruppe 2️⃣: Koshi-waza (Hüfttechniken)](#gruppe-2-koshi-waza-hüfttechniken)
-  - [Uki-goshi](#1-uki-goshi--hüftschwung)
-  - [Harai-goshi](#2-harai-goshi--hüftfeger)
-  - [Tsurikomi-goshi](#3-tsurikomi-goshi--hüftwurf-mit-zug-und-heben)
-- [Gruppe 3️⃣: Ashi-waza (Fußtechniken)](#gruppe-3-ashi-waza-fußtechniken)
-  - [Okuri-ashi-barai](#1-okuri-ashi-barai--gleitender-fußfeger)
-  - [Sasae-tsurikomi-ashi](#2-sasae-tsurikomi-ashi--blockierender-hebe-fußwurf)
-  - [Uchi-mata](#3-uchi-mata--innerer-schenkelwurf)
-- [Gruppe 4️⃣: Ma-sutemi-waza (Rückwärts-Opfertechniken)](#gruppe-4-ma-sutemi-waza-rückwärts-opfertechniken)
-  - [Tomoe-nage](#1-tomoe-nage--kreiswurf)
-  - [Ura-nage](#2-ura-nage--rückwurf)
-  - [Sumi-gaeshi](#3-sumi-gaeshi--eckendrehwurf)
-- [Gruppe 5️⃣: Yoko-sutemi-waza (Seitliche Opfertechniken)](#gruppe-5-yoko-sutemi-waza-seitliche-opfertechniken)
-  - [Yoko-gake](#1-yoko-gake--seitliches-einhängen)
-  - [Yoko-guruma](#2-yoko-guruma--seitenrad)
-  - [Uki-waza](#3-uki-waza--schwebewurf)
-- [Quellenhinweis](#-quellenhinweis)
-
 
 ## Einleitung
 
