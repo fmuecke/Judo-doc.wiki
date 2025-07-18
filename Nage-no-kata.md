@@ -40,7 +40,7 @@ Uke verliert durch eigenes Vorwärtsmoment das Gleichgewicht – Tori nutzt den 
 - Linke Seite gleichwertig
 
 
-### 🥋 2. Seoi-nage
+## 🥋 2. Seoi-nage
 
 背負投 – „Schulterwurf“
 
@@ -63,7 +63,7 @@ Ein Angriff wird durch Körperdrehung und Rückenkontakt aufgenommen und über e
 - Symmetrisch
 
 
-### 🥋 3. Kata-guruma
+## 🥋 3. Kata-guruma
 
 肩車 – „Schulterrad“
 
@@ -87,7 +87,7 @@ Tori nutzt das eigene Zentrum und Beinkraft, um Uke über die Schulterachse diag
 
 <div style="break-after:page"></div>
 
-## Gruppe 2️⃣: Koshi-waza (Hüfttechniken)
+# Gruppe 2️⃣: Koshi-waza (Hüfttechniken)
 
 Diese Gruppe demonstriert **Hüftwürfe**, bei denen Tori Uke **nahe an sich heranführt**, um ihn **über die eigene Hüftachse zu heben und zu werfen**. Dabei sind **Zentrumsarbeit**, **Rotation**, und eine **enge Körperverbindung** entscheidend.
 
@@ -100,7 +100,8 @@ Diese Gruppe demonstriert **Hüftwürfe**, bei denen Tori Uke **nahe an sich her
 
 
 
-### 🥋 1. Uki-goshi (浮腰 – „Hüftschwung“)
+## 🥋 1. Uki-goshi 
+(浮腰 – „Hüftschwung“)
 
 **🎯 Wirkprinzip:**  
 Tori nutzt das seitliche Eindrehen und die Hüfte als seitlichen Hebel, um Uke mit minimalem Körpereinsatz über eine Rotationsachse zu werfen – ein Musterbeispiel für effizientes „Ju“.
@@ -123,7 +124,8 @@ Tori nutzt das seitliche Eindrehen und die Hüfte als seitlichen Hebel, um Uke m
 - Seitenwechsel gleichwertig und technisch identisch
 
 
-### 🥋 2. Harai-goshi (払腰 – „Hüftfeger“)
+## 🥋 2. Harai-goshi 
+(払腰 – „Hüftfeger“)
 
 **🎯 Wirkprinzip:**  
 Tori verbindet Hüftrotation mit einem kraftvollen Feger, wobei Uke durch Zug, Drehung und Beinbewegung über das Zentrum von Tori gelenkt wird.
@@ -146,7 +148,8 @@ Tori verbindet Hüftrotation mit einem kraftvollen Feger, wobei Uke durch Zug, D
 - Technik beidseitig korrekt, keine Asymmetrie
 
 
-### 🥋 3. Tsurikomi-goshi (釣込腰 – „Hüftwurf mit Zug und Heben“)
+## 🥋 3. Tsurikomi-goshi 
+(釣込腰 – „Hüftwurf mit Zug und Heben“)
 
 **🎯 Wirkprinzip:**  
 Der Wurf kombiniert das aktive Heben („Tsuri“) mit dem tiefen Eintritt und Platzieren von Uke auf Toris Hüfte („Komi“). Die Bewegung ist rund, kontrolliert und kraftsparend durch Ausnutzung des Zentrums.
@@ -169,7 +172,7 @@ Der Wurf kombiniert das aktive Heben („Tsuri“) mit dem tiefen Eintritt und P
 
 <div style="break-after:page"></div>
 
-## Gruppe 3️⃣: Ashi-waza (Fußtechniken)
+# Gruppe 3️⃣: Ashi-waza (Fußtechniken)
 
 Diese Gruppe zeigt **Fuß- und Beintechniken**, bei denen Tori Ukes Bewegung durch **Blockieren, Fegen oder Heben mit dem Bein** aus dem Gleichgewicht bringt. Entscheidend ist das präzise **Timing**, da viele Techniken im Moment des **Umschreitens oder Abstützens von Uke** ansetzen.
 
@@ -180,7 +183,8 @@ Diese Gruppe zeigt **Fuß- und Beintechniken**, bei denen Tori Ukes Bewegung dur
 - **Koordination von Händen und Beinen**
 - **Dynamik, Rhythmus und Verbindung** zwischen Uke und Tori besonders relevant
 
-### 🥋 Technik 1. Okuri-ashi-barai (送足払 – „gleitender Fußfeger“)
+## 🥋 Technik 1. Okuri-ashi-barai
+(送足払 – „gleitender Fußfeger“)
 
 **🎯 Wirkprinzip:**  
 Tori nutzt Ukes Eigenbewegung im Schritt aus. Durch präzisen, leichten Impuls mit dem Fuß werden beide Füße gestört – Tori stört den Rhythmus und bringt Uke zum Fallen.
@@ -202,7 +206,8 @@ Tori nutzt Ukes Eigenbewegung im Schritt aus. Durch präzisen, leichten Impuls m
 - Uke fällt **aktiv**, mit Körperspannung und klarer Richtung  
 - Beide Seiten **gleichwertig ausgeführt**
 
-### 🥋 2. Sasae-tsurikomi-ashi (支釣込足 – „Blockierender Hebe-Fußwurf“)
+## 🥋 2. Sasae-tsurikomi-ashi 
+(支釣込足 – „Hebezug-Fußstoppen“)
 
 **🎯 Wirkprinzip:**  
 Tori unterbricht aktiv Ukes Schrittbewegung durch Blockieren mit dem Fuß. Der gezielte Hebezug mit Armen kippt Uke über das eigene blockierte Bein.
@@ -223,7 +228,8 @@ Tori unterbricht aktiv Ukes Schrittbewegung durch Blockieren mit dem Fuß. Der g
 - Seitenwechsel ohne Qualitätsverlust
 
 
-### 🥋 3. Uchi-mata (内股 – „Innerer Schenkelwurf“)
+## 🥋 3. Uchi-mata 
+(内股 – „Innerer Schenkelwurf“)
 
 **🎯 Wirkprinzip:**  
 Tori erzeugt Hebelwirkung durch Einhaken und Anheben von Ukes Bein mit dem gestreckten Oberschenkel. Der Wurf entsteht durch eine Kombination aus **Drehung**, **Hebung** und **Armzug**.
@@ -247,7 +253,7 @@ Tori erzeugt Hebelwirkung durch Einhaken und Anheben von Ukes Bein mit dem gestr
 
 <div style="break-after:page"></div>
 
-## Gruppe 4️⃣: Ma-sutemi-waza (Rückwärts-Opfertechniken)
+# Gruppe 4️⃣: Ma-sutemi-waza (Rückwärts-Opfertechniken)
 
 Diese Gruppe demonstriert Techniken, bei denen **Tori das eigene Gleichgewicht bewusst nach hinten opfert**, um Uke durch einen Zug, Hebel oder Kreisschwung zu werfen.  
 Toris **Rücken landet auf der Matte**, der Wurf entsteht durch **Geschwindigkeit, Kreisführung und Kontrolle des Zentrums**.
@@ -258,7 +264,8 @@ Toris **Rücken landet auf der Matte**, der Wurf entsteht durch **Geschwindigkei
 - Techniken folgen oft einem **kreis- oder bogenförmigen Bewegungsmuster**
 - Timing & Koordination zwischen Fall und Führung entscheiden über Erfolg
 
-### 🥋 1. Tomoe-nage (巴投 – „Kreiswurf“)
+## 🥋 1. Tomoe-nage
+(巴投 – „Kreiswurf“)
 
 **🎯 Wirkprinzip:**  
 Tori nutzt die Rücklage und den Druck des Fußes auf Ukes Bauch, kombiniert mit einem aktiven Zug, um Uke in einer Kreisbahn über sich hinweg zu führen.
@@ -280,7 +287,8 @@ Tori nutzt die Rücklage und den Druck des Fußes auf Ukes Bauch, kombiniert mit
 - Seitenwechsel gleichwertig
 
 
-### 🥋 2. Ura-nage (裏投 – „Rückwurf“)
+## 🥋 2. Ura-nage 
+(裏投 – „Rückwurf“)
 
 **🎯 Wirkprinzip:**  
 Tori absorbiert Ukes Angriff durch Rücklage und führt Uke durch einen Impuls aus Rumpf und Hüfte über das eigene Zentrum rückwärts zu Boden.
@@ -301,7 +309,8 @@ Tori absorbiert Ukes Angriff durch Rücklage und führt Uke durch einen Impuls a
 - Uke bleibt gestreckt, Kopf nicht hängen lassen  
 - Symmetrisch ausgeführt
 
-### 🥋 3. Sumi-gaeshi (隅返 – „Eckendrehwurf“)
+## 🥋 3. Sumi-gaeshi 
+(隅返 – „Eckendrehwurf“)
 
 **🎯 Wirkprinzip:**  
 Ein Spiralwurf über die Ecke, bei dem Tori Ukes Gleichgewicht diagonal bricht und durch kontrolliertes Absenken + Beinführung den Wurf in Bogenform durchführt.
@@ -323,7 +332,7 @@ Ein Spiralwurf über die Ecke, bei dem Tori Ukes Gleichgewicht diagonal bricht u
 
 <div style="break-after:page"></div>
 
-## Gruppe 5️⃣: Yoko-sutemi-waza (Seitliche Opfertechniken)
+# Gruppe 5️⃣: Yoko-sutemi-waza (Seitliche Opfertechniken)
 
 In dieser letzten Gruppe demonstriert Tori Würfe, bei denen das eigene Gleichgewicht **seitlich geopfert** wird.  
 Tori bringt Uke durch eine Kombination aus **Kippmoment, Rotation und Körperabsenkung zur Seite zu Fall** – oft in enger Verbindung mit Taisabaki und Beinführung.
@@ -336,7 +345,8 @@ Tori bringt Uke durch eine Kombination aus **Kippmoment, Rotation und Körperabs
 - **Kontrollierte Seitenlage und Wurfbogen** entscheidend
 
 
-### 🥋 1. Yoko-gake (横掛 – „Seitliches Einhängen“)
+## 🥋 1. Yoko-gake 
+(横掛 – „Seitliches Einhängen“)
 
 **🎯 Wirkprinzip:**  
 Ein seitlicher Opferwurf durch Blockieren von Ukes Bein kombiniert mit einem diagonalen Zug. Tori kippt nach rechts, während Uke durch die entstehende Lücke nach vorn-fallend kippt.
@@ -359,7 +369,8 @@ Ein seitlicher Opferwurf durch Blockieren von Ukes Bein kombiniert mit einem dia
 
 
 
-### 🥋 2. Yoko-guruma (横車 – „Seitenrad“)
+## 🥋 2. Yoko-guruma 
+(横車 – „Seitenrad“)
 
 **🎯 Wirkprinzip:**  
 Ein **radartiger Wurf**, bei dem Tori Uke über ein seitlich gelegtes Bein nach außen dreht – Rotation entsteht um eine seitliche Achse, die durch Toris Körper gebildet wird.
@@ -382,7 +393,8 @@ Ein **radartiger Wurf**, bei dem Tori Uke über ein seitlich gelegtes Bein nach 
 
 
 
-### 🥋 3. Uki-waza (浮技 – „Schwebewurf“)
+## 🥋 3. Uki-waza 
+(浮技 – „Schwebewurf“)
 
 **🎯 Wirkprinzip:**  
 Ein Wurf aus dem Gleichgewicht durch **scheinbare Schwebe- und Kippbewegung** – Uke verliert durch die Kombination aus Zug und seitlicher Absenkung den Halt.
@@ -403,7 +415,7 @@ Ein Wurf aus dem Gleichgewicht durch **scheinbare Schwebe- und Kippbewegung** �
 - Beide Seiten gleichwertig
 
 
-## 📚 Quellen
+# 📚 Quellen
 
 Diese Ausarbeitung basiert auf den offiziellen Vorgaben und Referenzmaterialien zu den Kodokan-Kata, insbesondere:
 
