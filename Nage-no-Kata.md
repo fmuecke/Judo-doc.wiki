@@ -13,22 +13,25 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 
 <table>
 <tr>
-  <th style="text-align: left">Gruppe 1️⃣ - Te-waza (手技)</th>
-  <th style="text-align: left">Gruppe 2️⃣ - Koshi-waza (腰技)</th></tr>
+  <td style="text-align: left"><b>Gruppe 1️⃣ - Te-waza (手技)</b></td>
+  <td style="text-align: left"><b>Gruppe 2️⃣ - Koshi-waza (腰技)</b></td>
+</tr>
 <tr>
   <td style="vertical-align: top; text-align: left;">
 1. Uki-otoshi (浮落) – „Fallzug“<br/>
 2. Seoi-nage (背負投) – „Schulterwurf“<br/>
 3. Kata-guruma (肩車) – „Schulterrad“
-</td>
-<td style="vertical-align: top; text-align: left;">
+  </td>
+  <td style="vertical-align: top; text-align: left;">
 1. Uki-goshi (浮腰) – „Hüftschwung“<br/>
 2. Harai-goshi (払腰) – „Hüftfeger“<br/>
 3. Tsurikomi-goshi (釣込腰) – „Hüftwurf mit Hebezug“
-</td></tr>
+  </td>
+</tr>
 <tr>
-  <th style="text-align: left">Gruppe 3️⃣ - Ashi-waza (足技)</th>
-  <th style="text-align: left">Gruppe 4️⃣ - Ma-sutemi-waza (真捨身技)</th></tr>
+  <td style="text-align: left"><b>Gruppe 3️⃣ - Ashi-waza (足技)</b></td>
+  <td style="text-align: left"><b>Gruppe 4️⃣ - Ma-sutemi-waza (真捨身技)</b></td>
+</tr>
 <tr>
   <td style="vertical-align: top; text-align: left;">
 1. Okuri-ashi-barai (送足払) – „gleitender Fußfeger“<br/>
@@ -42,7 +45,7 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
   </td>
 </tr>
 <tr>
-  <th style="text-align: left" colspan="2">Gruppe 5️⃣ - Yoko-sutemi-waza (橫捨身技)</th>
+  <td style="text-align: left"><b>Gruppe 5️⃣ - Yoko-sutemi-waza (橫捨身技)</b></td>
 </tr>
 <tr>
   <td style="vertical-align: top; text-align: left;">
