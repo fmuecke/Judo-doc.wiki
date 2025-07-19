@@ -49,53 +49,6 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
     <th>🌀<br><strong>Ju – Nachgeben statt Widerstand</strong></th>
     <th>🧘‍<br><strong>Kontrolle über Körper und Geist</strong></th>
     <th>🤝<br><strong>Harmonie und Zusammenarbeit</strong></th>
-    <th>⚖️<br><strong>Ausbalancieren von Kräften</strong></th>
-    <th>🌀<br><strong>Kreisförmige und spiralförmige Bewegungen</strong></th>
-    <th>🕊️<br><strong>Gewaltfreiheit und Ästhetik</strong></th>
-  </tr>
-  <tr>
-    <td style="vertical-align: top; text-align: left;">
-      Das zentrale Prinzip: Stärke wird nicht mit Gegengewalt beantwortet.<br>
-      Stattdessen wird Kraft <strong>umgelenkt, ausgeglichen oder aufgenommen</strong>.<br>
-      <em>„Softness controls strength“</em>
-    </td>
-    <td style="vertical-align: top; text-align: left;">
-      Schulung von <strong>Haltung, Gleichgewicht, Atmung, Timing und innerer Ruhe</strong>.<br>
-      Bewegungen sind <strong>bewusst, kontrolliert und fließend</strong>.<br>
-      Förderung von <strong>Achtsamkeit und Körperbewusstsein</strong>.
-    </td>
-    <td style="vertical-align: top; text-align: left;">
-      Partnerarbeit steht im Vordergrund: <strong>Tori und Uke</strong> müssen im Einklang agieren.<br>
-      Ziel ist <strong>gegenseitiges Verstehen und Respekt</strong>, nicht Konfrontation.<br>
-      <strong>Kooperation statt Wettbewerb</strong>.
-    </td>
-    <td style="vertical-align: top; text-align: left;">
-      Techniken zeigen, wie gegensätzliche Kräfte <strong>ohne Widerstand</strong> ausgeglichen werden.<br>
-      Betonung von <strong>Gleichgewicht in Bewegung</strong>:<br>
-      – <em>Shizentai</em> (natürliche Haltung)<br>
-      – <em>Kuzushi</em> (Gleichgewichtsstörung)<br>
-      – <em>Tsukuri</em> (Vorbereitung)<br>
-      – <em>Kake</em> (Ausführung)
-    </td>
-    <td style="vertical-align: top; text-align: left;">
-      Vermeidung von Kraft-gegen-Kraft-Situationen.<br>
-      <strong>Kreis- und Spiralbewegungen</strong> leiten Energie weiter oder um.<br>
-      Unterstützt das Prinzip des <strong>Fließens und Mitnehmens</strong>, nicht des Stoppens.
-    </td>
-    <td style="vertical-align: top; text-align: left;">
-      Die Kata ist <strong>eine Form der Bewegungskunst</strong>.<br>
-      Bewegungen sollen <strong>weich, harmonisch und schön</strong> sein.<br>
-      Im Vordergrund steht die <strong>ästhetische Darstellung von Prinzipien</strong>, nicht Effektivität im Kampf.
-    </td>
-  </tr>
-</table>
-
-
-<table border="1" cellspacing="0" cellpadding="8" style="width:100%; table-layout:fixed;">
-  <tr>
-    <th>🌀<br><strong>Ju – Nachgeben statt Widerstand</strong></th>
-    <th>🧘‍<br><strong>Kontrolle über Körper und Geist</strong></th>
-    <th>🤝<br><strong>Harmonie und Zusammenarbeit</strong></th>
   </tr>
   <tr>
     <td style="vertical-align: top; text-align: left;">
@@ -140,7 +93,6 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
     </td>
   </tr>
 </table>
-
 
 
 # 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
