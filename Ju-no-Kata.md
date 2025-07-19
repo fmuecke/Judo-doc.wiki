@@ -30,15 +30,13 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 
 ## Einordnung
 
-Die **Ju-no-Kata** ist eine offizielle Kata des Kodokan Judo. Sie ist in drei Gruppen (Sets) zu je fünf Techniken unterteilt. Jede Gruppe folgt einem eigenen **pädagogischen und prinzipiellen Schwerpunkt**, der sich in der Auswahl und Dynamik der Techniken widerspiegelt:
-
-| Gruppe         | Fokus                                                | Bildliche Beschreibung                                 |
-| -------------- | ---------------------------------------------------- | ------------------------------------------------------ |
-| **Dai-ikkyo**  | Frontaler Angriff, Nachgeben, Kontrolle              | *Der Gegner kommt gerade auf dich zu.*                 |
-| **Dai-nikyo**  | Winkel, Rhythmuswechsel, Rotation                    | *Der Angriff ist schräg, versetzt oder komplex.*       |
-| **Dai-sankyo** | Inneres Gleichgewicht, Spiralprinzip, minimale Kraft | *Du führst mit Ruhe und Präsenz – fast ohne Bewegung.* |
-
+Die **Ju-no-Kata** ist eine offizielle Kata des Kodokan Judo. 
 Sie vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonische, fließende Bewegungen in Achtsamkeit mit dem Partner – ohne Kraft, aber mit maximaler Wirkung.
+Jede ihrer drei Gruppen ist in fünf Techniken unterteilt und folgt einem eigenen **pädagogischen und prinzipiellen Schwerpunkt**, der sich in der Auswahl und Dynamik der Techniken widerspiegelt:
+
+- *Dai-ikkyo*: Geräder Angriff, Nachgeben, Kontrolle
+- *Dai-nikyo*: Schräger/seitlicher Angriff, Rhythmuswechsel, Rotation
+- *Dai-sankyo*: Inneres Gleichgewicht, Spiralprinzip, minimale Kraft
 
 ## Grundlegende Prinzipien
 
@@ -79,7 +77,7 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
       – <em>Shizentai</em> (natürliche Haltung)<br>
       – <em>Kuzushi</em> (Gleichgewichtsstörung)<br>
       – <em>Tsukuri</em> (Vorbereitung)<br>
-      – <em>Kake</em> (Ausführung)
+      – <em>Kake</em> (Ausführung)<br>
     </td>
     <td style="vertical-align: top; text-align: left;">
       Vermeidung von Kraft-gegen-Kraft-Situationen.<br>
@@ -94,11 +92,15 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
   </tr>
 </table>
 
+## Hinweise zur Ausführung
 
-# 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
+Nach der Kontrolle oder Wirkung der Technik streben beide Partner sichtbar in den Shizen-tai zurück – als Ausdruck von Gleichgewicht und innerer Ruhe.
+
+
+# 1️⃣ **Dai-ikkyo (Erste Gruppe)**
 
 **Schwerpunkte:**
-- **Frontalangriffe** (Stoß, Druck, Griff)
+- **Gerade Angriffe** (Stoß, Druck, Griff)
 - Umgang mit **klar erkennbaren, linearen Kräften**
 - **Grundprinzipien des Nachgebens**, Ausweichen, Kontrolle
 
