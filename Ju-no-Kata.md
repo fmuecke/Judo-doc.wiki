@@ -1,121 +1,110 @@
-# **Ju-no-Kata** (柔の形 – „Form der Sanftheit“)
-
-# Allgemein
+***Ju-no-Kata (柔の形 – „Form der Sanftheit“)***
 
 Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 <small>Basierend auf: Kodokan Kata Textbook (2015), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024)</small>
 
-## Übersicht der Techniken
-
-### Dai-ikkyo (1. Gruppe)
-1. **Tsuki-dashi (突き出し)** – Stoß nach vorne  
-2. **Kata-oshi (肩押し)** – Schulterdrücken  
-3. **Ryote-dori (両手取)** – Beidseitiges Handgreifen  
-4. **Kata-mawashi (肩回し)** – Schulterdrehen  
-5. **Ago-oshi (顎押し)** – Kinnschieben  
-
-### Dai-nikyo (2. Gruppe)
-1. **Kiri-oroshi (切り下ろし)** – Abwärtsschneiden  
-2. **Ryokata-oshi (両肩押し)** – Beidseitiges Schulterdrücken  
-3. **Naname-uchi (斜め打ち)** – Schräger Schlag  
-4. **Katate-dori (片手取)** – Einseitiges Handgreifen  
-5. **Katate-age (片手上げ)** – Einseitiges Heben  
-
-### Dai-sankyo (3. Gruppe)
-1. **Obi-tori (帯取り)** – Gürtelfassen  
-2. **Mune-oshi (胸押し)** – Brustdrücken  
-3. **Tsuki-age (突き上げ)** – Stoß nach oben  
-4. **Uchi-oroshi (打ち下ろし)** – Abwärtsschlag  
-5. **Ryogan-tsuki (両眼突き)** – Stoß gegen beide Augen  
+# Allgemeines
 
 ## Einordnung
 
 Die **Ju-no-Kata** ist eine offizielle Kata des Kodokan Judo. Sie ist in drei Gruppen (Sets) zu je fünf Techniken unterteilt. Jede Gruppe folgt einem eigenen **pädagogischen und prinzipiellen Schwerpunkt**, der sich in der Auswahl und Dynamik der Techniken widerspiegelt:
 
-| Gruppe         | Fokus                                | Bildliche Beschreibung                                 |
-| -------------- | ------------------------------------ | ------------------------------------------------------ |
-| **Dai-ikkyo**  | Frontaler Angriff, Nachgeben, Kontrolle     | *Der Gegner kommt gerade auf dich zu.*                 |
-| **Dai-nikyo**  | Winkel, Rhythmuswechsel, Rotation    | *Der Angriff ist schräg, versetzt oder komplex.*       |
+| Gruppe         | Fokus                                                | Bildliche Beschreibung                                 |
+| -------------- | ---------------------------------------------------- | ------------------------------------------------------ |
+| **Dai-ikkyo**  | Frontaler Angriff, Nachgeben, Kontrolle              | *Der Gegner kommt gerade auf dich zu.*                 |
+| **Dai-nikyo**  | Winkel, Rhythmuswechsel, Rotation                    | *Der Angriff ist schräg, versetzt oder komplex.*       |
 | **Dai-sankyo** | Inneres Gleichgewicht, Spiralprinzip, minimale Kraft | *Du führst mit Ruhe und Präsenz – fast ohne Bewegung.* |
+
+## Übersicht der Techniken
+
+**Dai-ikkyo (1. Gruppe)**
+1. _Tsuki-dashi (突き出し)_ – Stoß nach vorne  
+2. _Kata-oshi (肩押し)_ – Schulterdrücken  
+3. _Ryote-dori (両手取)_ – Beidseitiges Handgreifen  
+4. _Kata-mawashi (肩回し)_ – Schulterdrehen  
+5. _Ago-oshi (顎押し)_ – Kinnschieben  
+
+**Dai-nikyo (2. Gruppe)**
+1. Kiri-oroshi (切り下ろし)_ – Abwärtsschneiden  
+2. Ryokata-oshi (両肩押し)_ – Beidseitiges Schulterdrücken  
+3. Naname-uchi (斜め打ち)_ – Schräger Schlag  
+4. Katate-dori (片手取)_ – Einseitiges Handgreifen  
+5. Katate-age (片手上げ)_ – Einseitiges Heben  
+
+**Dai-sankyo (3. Gruppe)**
+1. _Obi-tori (帯取り)_ – Gürtelfassen  
+2. _Mune-oshi (胸押し)_ – Brustdrücken  
+3. _Tsuki-age (突き上げ)_ – Stoß nach oben  
+4. _Uchi-oroshi (打ち下ろし)_ – Abwärtsschlag  
+5. _Ryogan-tsuki (両眼突き)_ – Stoß gegen beide Augen  
 
 ## Grundlegende Prinzipien
 
 Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – also des **Nachgebens, Umlenkens und der Weichheit** – erfahrbar zu machen. Im Gegensatz zu kämpferischen Kata liegt der Fokus hier auf **Körperbeherrschung, Partnerarbeit und innerer Harmonie**.
 
-### 🌀 1. Ju – Nachgeben statt Widerstand
-- Das zentrale Prinzip: Stärke wird nicht mit Gegengewalt beantwortet.
-- Stattdessen wird Kraft **umgelenkt, ausgeglichen oder aufgenommen**.
-- > *„Softness controls strength“*
+1. 🌀 **Ju – Nachgeben statt Widerstand**
+   - Das zentrale Prinzip: Stärke wird nicht mit Gegengewalt beantwortet.
+   - Stattdessen wird Kraft **umgelenkt, ausgeglichen oder aufgenommen**.
+   - > *„Softness controls strength“*
 
+2. 🧘‍ **Kontrolle über Körper und Geist**
+   - Schulung von **Haltung, Gleichgewicht, Atmung, Timing und innerer Ruhe**.
+   - Bewegungen sind **bewusst, kontrolliert und fließend**.
+   - Förderung von **Achtsamkeit und Körperbewusstsein**.
 
-### 🧘‍ 2. Kontrolle über Körper und Geist
-- Schulung von **Haltung, Gleichgewicht, Atmung, Timing und innerer Ruhe**.
-- Bewegungen sind **bewusst, kontrolliert und fließend**.
-- Förderung von **Achtsamkeit und Körperbewusstsein**.
+3. 🤝 **Harmonie und Zusammenarbeit**
+   - Partnerarbeit steht im Vordergrund: **Tori und Uke** müssen im Einklang agieren.
+   - Ziel ist **gegenseitiges Verstehen und Respekt**, nicht Konfrontation.
+   - **Kooperation statt Wettbewerb**.
 
+4. ⚖️ **Ausbalancieren von Kräften**
+   - Techniken zeigen, wie gegensätzliche Kräfte **ohne Widerstand** ausgeglichen werden.
+   - Betonung von **Gleichgewicht in Bewegung**:
+     - *Shizentai* (natürliche Haltung)
+     - *Kuzushi* (Gleichgewichtsstörung)
+     - *Tsukuri* (Vorbereitung)
+     - *Kake* (Ausführung)
 
-### 🤝 3. Harmonie und Zusammenarbeit
-- Partnerarbeit steht im Vordergrund: **Tori und Uke** müssen im Einklang agieren.
-- Ziel ist **gegenseitiges Verstehen und Respekt**, nicht Konfrontation.
-- **Kooperation statt Wettbewerb**.
+5. 🌀 **Kreisförmige und spiralförmige Bewegungen**
+   - Vermeidung von Kraft-gegen-Kraft-Situationen.
+   - **Kreis- und Spiralbewegungen** leiten Energie weiter oder um.
+   - Unterstützt das Prinzip des **Fließens und Mitnehmens**, nicht des Stoppens.
 
+6. 🕊️ **Gewaltfreiheit und Ästhetik**
+   - Die Kata ist **eine Form der Bewegungskunst**.
+   - Bewegungen sollen **weich, harmonisch und schön** sein.
+   - Im Vordergrund steht die **ästhetische Darstellung von Prinzipien**, nicht Effektivität im Kampf.
 
-### ⚖️ 4. Ausbalancieren von Kräften
-- Techniken zeigen, wie gegensätzliche Kräfte **ohne Widerstand** ausgeglichen werden.
-- Betonung von **Gleichgewicht in Bewegung**:
-  - *Shizentai* (natürliche Haltung)
-  - *Kuzushi* (Gleichgewichtsstörung)
-  - *Tsukuri* (Vorbereitung)
-  - *Kake* (Ausführung)
-
-
-### 🌀 5. Kreisförmige und spiralförmige Bewegungen
-- Vermeidung von Kraft-gegen-Kraft-Situationen.
-- **Kreis- und Spiralbewegungen** leiten Energie weiter oder um.
-- Unterstützt das Prinzip des **Fließens und Mitnehmens**, nicht des Stoppens.
-
-
-### 🕊️ 6. Gewaltfreiheit und Ästhetik
-- Die Kata ist **eine Form der Bewegungskunst**.
-- Bewegungen sollen **weich, harmonisch und schön** sein.
-- Im Vordergrund steht die **ästhetische Darstellung von Prinzipien**, nicht Effektivität im Kampf.
-
-
-### Umsetzung der Prinzipien
+### Anwendung der Prinzipien
 
 Die Ju-no-Kata vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonische, fließende Bewegungen in Achtsamkeit mit dem Partner – ohne Kraft, aber mit maximaler Wirkung.
 
 #### 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
-
-* **Frontalangriffe** (Stoß, Druck, Griff)
-* Umgang mit **klar erkennbaren, linearen Kräften**
-* **Grundprinzipien des Nachgebens**, Ausweichen, Kontrolle
+- **Frontalangriffe** (Stoß, Druck, Griff)
+- Umgang mit **klar erkennbaren, linearen Kräften**
+- **Grundprinzipien des Nachgebens**, Ausweichen, Kontrolle
 
 > *„Was tust du, wenn jemand auf dich zukommt oder dich direkt packt?“*
 > Lernen, **ruhig zu bleiben**, **nachzugeben** und **die Kraft umzulenken**.
 
 #### 2️⃣ **Dai-nikyo (Zweite Gruppe) – „Komplexere Winkel und Richtungswechsel“**
-
-* **Schräg geführte Angriffe**, Schnitte, diagonale Kraft
-* **Rhythmuswechsel**, **Kombinationen** von Stoß, Schnitt, Griff
-* Mehr Bewegung **in mehreren Ebenen**
+- **Schräg geführte Angriffe**, Schnitte, diagonale Kraft
+- **Rhythmuswechsel**, **Kombinationen** von Stoß, Schnitt, Griff
+- Mehr Bewegung **in mehreren Ebenen**
 
 > *„Was, wenn der Angriff nicht direkt, sondern schräg oder von der Seite kommt?“*
 > Lernen, sich in **kreisenden Mustern** zu bewegen, **Körperachsen zu nutzen**, und **zwischen Angriff und Konter zu fließen**.
 
 #### 3️⃣ **Dai-sankyo (Dritte Gruppe) – „Innere Kontrolle & maximale Weichheit“**
-
-* **Fortgeschrittene Kontrolle ohne sichtbare Gewalt**
-* Feinfühlige Arbeit mit **Zentrum, Timing und minimaler Bewegung**
-* Viele **spiralförmige**, kontrollierende Bewegungen mit deutlicher Zentrumsführung
+- **Fortgeschrittene Kontrolle ohne sichtbare Gewalt**
+- Feinfühlige Arbeit mit **Zentrum, Timing und minimaler Bewegung**
+- Viele **spiralförmige**, kontrollierende Bewegungen mit deutlicher Zentrumsführung
 
 > *„Wie führst du ohne zu führen? Wie kontrollierst du, ohne zu halten?“*
 > Lernen, mit **minimaler Energie maximale Wirkung** zu erzielen – fast **meditative Bewegungsqualität**.
 
 
 # Ausführung
-
-Abgestimmt auf Kodokan, IJF & DJB-Regelwerk 2024; Fokus auf Prinzipien, Bewertungskriterien & Knackpunkte
 
 ## 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
 
