@@ -1,5 +1,5 @@
-**Technikbeschreibung und Prinzipienausarbeitung**
-<small>Basierend auf: Kodokan Kata Textbook (2015), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024), Florian Mücke (Juli 2025)</small>
+Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
+<small>Basierend auf: Kodokan Kata Textbook (2014), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024)</small>
 
 # Einleitung
 
@@ -427,7 +427,5 @@ Diese Ausarbeitung basiert auf den offiziellen Vorgaben und Referenzmaterialien 
 
 - **Deutscher Judo-Bund e. V. (DJB)**: *Regelwerk Kata-Wettbewerbe*, Ausgabe 2024  
   [www.judobund.de](https://www.judobund.de)
-
-Diese Dokumentation dient der methodischen und technischen Vorbereitung auf Dan-Prüfungen und Kata-Wettbewerbe gemäß den offiziellen Richtlinien. Sie ersetzt nicht die praktische Anleitung durch autorisierte Lehrpersonen.
 
 Florian Mücke, Juli 2025
