@@ -15,6 +15,8 @@ Die **Ju-no-Kata** ist eine offizielle Kata des Kodokan Judo. Sie ist in drei Gr
 | **Dai-nikyo**  | Winkel, Rhythmuswechsel, Rotation                    | *Der Angriff ist schräg, versetzt oder komplex.*       |
 | **Dai-sankyo** | Inneres Gleichgewicht, Spiralprinzip, minimale Kraft | *Du führst mit Ruhe und Präsenz – fast ohne Bewegung.* |
 
+Sie vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonische, fließende Bewegungen in Achtsamkeit mit dem Partner – ohne Kraft, aber mit maximaler Wirkung.
+
 ## Übersicht der Techniken
 
 **Dai-ikkyo (1. Gruppe)**
@@ -75,11 +77,12 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
    - Bewegungen sollen **weich, harmonisch und schön** sein.
    - Im Vordergrund steht die **ästhetische Darstellung von Prinzipien**, nicht Effektivität im Kampf.
 
-### Anwendung der Prinzipien
 
-Die Ju-no-Kata vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonische, fließende Bewegungen in Achtsamkeit mit dem Partner – ohne Kraft, aber mit maximaler Wirkung.
+# Ausführung
 
-#### 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
+## 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
+
+**Schwerpunkte:***
 - **Frontalangriffe** (Stoß, Druck, Griff)
 - Umgang mit **klar erkennbaren, linearen Kräften**
 - **Grundprinzipien des Nachgebens**, Ausweichen, Kontrolle
@@ -87,26 +90,6 @@ Die Ju-no-Kata vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durc
 > *„Was tust du, wenn jemand auf dich zukommt oder dich direkt packt?“*
 > Lernen, **ruhig zu bleiben**, **nachzugeben** und **die Kraft umzulenken**.
 
-#### 2️⃣ **Dai-nikyo (Zweite Gruppe) – „Komplexere Winkel und Richtungswechsel“**
-- **Schräg geführte Angriffe**, Schnitte, diagonale Kraft
-- **Rhythmuswechsel**, **Kombinationen** von Stoß, Schnitt, Griff
-- Mehr Bewegung **in mehreren Ebenen**
-
-> *„Was, wenn der Angriff nicht direkt, sondern schräg oder von der Seite kommt?“*
-> Lernen, sich in **kreisenden Mustern** zu bewegen, **Körperachsen zu nutzen**, und **zwischen Angriff und Konter zu fließen**.
-
-#### 3️⃣ **Dai-sankyo (Dritte Gruppe) – „Innere Kontrolle & maximale Weichheit“**
-- **Fortgeschrittene Kontrolle ohne sichtbare Gewalt**
-- Feinfühlige Arbeit mit **Zentrum, Timing und minimaler Bewegung**
-- Viele **spiralförmige**, kontrollierende Bewegungen mit deutlicher Zentrumsführung
-
-> *„Wie führst du ohne zu führen? Wie kontrollierst du, ohne zu halten?“*
-> Lernen, mit **minimaler Energie maximale Wirkung** zu erzielen – fast **meditative Bewegungsqualität**.
-
-
-# Ausführung
-
-## 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
 
 ### 🥋 1. Tsuki-dashi
 (突き出し – „Stoß nach vorne“)
@@ -134,7 +117,7 @@ Vermeidung eines direkten Frontalangriffs durch **Nachgeben**, **Umlenkung** und
 - Kontrolle durch **Zug & Führung**, keine Kraft
 - **Verbindung bleibt erhalten**
 - **Mairi klar sichtbar**
----
+
 
 ### 🥋 2. Kata-oshi
 (肩押し – „Schulterdrücken“)
@@ -159,7 +142,6 @@ Ein von hinten ausgehender Druck wird **nicht blockiert**, sondern durch **Körp
 - **Spirale sichtbar**, Bewegung fließt
 - Mairi klar sichtbar
 
----
 
 ### 🥋 3. Ryote-dori 
 (両手取 – „Beidseitiges Handgreifen“)
@@ -184,7 +166,6 @@ Ein beidhändiger Griff wird durch **Zentrumsarbeit** und **Rotation** aufgelös
 - **Fußarbeit korrekt** (kein Kreuzen oder Hüpfen)
 - Mairi klar und pünktlich
 
----
 
 ### 🥋 4. Kata-mawashi 
 (肩回し – „Schulterdrehen“)
@@ -210,7 +191,6 @@ Demonstration kontrollierter Rotation – Uke nutzt gleichzeitig **Zug und Druck
 - Uke zeigt **Körperspannung und Streckung**, kein Passivsein
 - Kein Wurf, aber klare Kontrolle sichtbar
 
----
 
 ### 🥋 5. Ago-oshi 
 (顎押し – „Kinnschieben“)
@@ -235,9 +215,8 @@ Ein Angriff auf das Kinn wird durch **Seitendrehung**, **Griffumlenkung** und **
 - Kontrolle beider Arme über Rücken: **leicht gebeugt**, **Handflächen zeigen nach oben**
 - Mairi korrekt
 
----
 
-### 📌 Zusammenfassung der Prinzipien in Gruppe I:
+### Reflektion der Prinzipien
 
 | Prinzip                | Anwendung in Dai-ikkyo                                      |
 |------------------------|-------------------------------------------------------------|
@@ -248,11 +227,17 @@ Ein Angriff auf das Kinn wird durch **Seitendrehung**, **Griffumlenkung** und **
 | **Harmonie (Nagare)**  | Fließende Bewegungen im Gleichklang mit Uke                 |
 | **Kontrolle statt Kraft** | Führung durch Griffe, Körperschwerpunkt, Timing         |
 
-
+---
 
 ## 2️⃣ Dai-nikyo (Zweite Gruppe)
 
-_Thema:_ Komplexere Winkel, diagonale Kräfte, Rhythmuswechsel
+**Schwerpunkte:**
+- **Schräg geführte Angriffe**, Schnitte, diagonale Kraft, komplexere Winkel
+- **Rhythmuswechsel**, **Kombinationen** von Stoß, Schnitt, Griff
+- Mehr Bewegung **in mehreren Ebenen**
+
+> *„Was, wenn der Angriff nicht direkt, sondern schräg oder von der Seite kommt?“*
+> Lernen, sich in **kreisenden Mustern** zu bewegen, **Körperachsen zu nutzen**, und **zwischen Angriff und Konter zu fließen**.
 
 
 ### 🥋 1. Kiri-oroshi 
@@ -363,7 +348,7 @@ Ein einseitiger Druck wird **nach oben gelenkt**, wodurch Uke aus dem Gleichgewi
 - Kontrolle in natürlicher Bewegung
 - Mairi durch Körpersprache oder Tippen
 
-### 📌 Zusammenfassung der Prinzipien in Gruppe II (Dai-nikyo)
+### Reflektion der Prinzipien
 
 | Prinzip                  | Anwendung in Dai-nikyo                                                              |
 |--------------------------|-------------------------------------------------------------------------------------|
@@ -374,9 +359,17 @@ Ein einseitiger Druck wird **nach oben gelenkt**, wodurch Uke aus dem Gleichgewi
 | **Konterverhalten Uke**   | Uke agiert aktiver, z. B. mit Griffen, Schlägen oder Druck – keine bloße Vorlage      |
 | **Verbundene Reaktion**   | Angriff und Reaktion wirken wie eine organische Einheit, nicht wie Einzelschritte     |
 
+---
 
 ## 3️⃣ Dai-sankyo (Dritte Gruppe)
-_Thema_: Innere Kontrolle, Zentrumsarbeit, spiralige Bewegungen mit minimaler Kraft
+
+**Schwerpunkte:**
+- **Fortgeschrittene (innere) Kontrolle ohne sichtbare Gewalt**
+- Feinfühlige Arbeit mit **Zentrum, Timing und minimaler Bewegung**
+- **spiralförmige**, kontrollierende Bewegungen mit deutlicher Zentrumsführung
+
+> *„Wie führst du ohne zu führen? Wie kontrollierst du, ohne zu halten?“*
+> Lernen, mit **minimaler Energie maximale Wirkung** zu erzielen – fast **meditative Bewegungsqualität**.
 
 
 ### 🥋 1. Obi-tori 
@@ -470,8 +463,7 @@ Ein Doppelangriff wird durch **Zentrierung, Drehung und innere Ruhe** abgeleitet
 - Kontrolle mit minimaler Kraft
 - Abschluss stabil & zentriert
 
-
-### 📌 Zusammenfassung der Prinzipien in Gruppe III (Dai-sankyo)
+### Reflektion der Prinzipien
 
 | Prinzip                   | Anwendung in Dai-sankyo                                                             |
 |---------------------------|--------------------------------------------------------------------------------------|
@@ -482,6 +474,7 @@ Ein Doppelangriff wird durch **Zentrierung, Drehung und innere Ruhe** abgeleitet
 | **Ruhe & Klarheit**        | Bewegungen sind klar, ruhig, fast meditativ – kein hektisches oder aggressives Verhalten |
 | **Maximale Kontrolle**     | Ziel ist vollständige Kontrolle des Partners – ohne ihn zu blockieren oder zu drücken |
 
+---
 
 # 📚 Quellen
 
