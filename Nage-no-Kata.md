@@ -11,9 +11,12 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 
 ## Übersicht der Techniken
 
-<table style="text-align: left">
-<tr><th >Gruppe 1️⃣ - Te-waza (手技) </th><th>Gruppe 2️⃣ - Koshi-waza (腰技)</th></tr>
-<tr><td style="vertical-align: top; text-align: left;">
+<table>
+<tr>
+  <th style="text-align: left">Gruppe 1️⃣ - Te-waza (手技)</th>
+  <th style="text-align: left">Gruppe 2️⃣ - Koshi-waza (腰技)</th></tr>
+<tr>
+  <td style="vertical-align: top; text-align: left;">
 1. Uki-otoshi (浮落) – „Fallzug“<br/>
 2. Seoi-nage (背負投) – „Schulterwurf“<br/>
 3. Kata-guruma (肩車) – „Schulterrad“
@@ -23,22 +26,31 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 2. Harai-goshi (払腰) – „Hüftfeger“<br/>
 3. Tsurikomi-goshi (釣込腰) – „Hüftwurf mit Hebezug“
 </td></tr>
-<tr><th>Gruppe 3️⃣ - Ashi-waza (足技)</th><th>Gruppe 4️⃣ - Ma-sutemi-waza (真捨身技)</th></tr>
-<tr><td style="vertical-align: top; text-align: left;">
+<tr>
+  <th style="text-align: left">Gruppe 3️⃣ - Ashi-waza (足技)</th>
+  <th style="text-align: left">Gruppe 4️⃣ - Ma-sutemi-waza (真捨身技)</th></tr>
+<tr>
+  <td style="vertical-align: top; text-align: left;">
 1. Okuri-ashi-barai (送足払) – „gleitender Fußfeger“<br/>
 2. Sasae-tsurikomi-ashi (支釣込足) – „Hebezug-Fußstoppen“<br/>
 3. Uchi-mata (内股) – „Innerer Schenkelwurf“
-</td><td style="vertical-align: top; text-align: left;">
+  </td>
+  <td style="vertical-align: top; text-align: left;">
 1. Tomoe-nage (巴投) – „Kreiswurf“<br/>
 2. Ura-nage (裏投) – „Rückwurf“<br/>
 3 Sumi-gaeshi (隅返) – „Eckendrehwurf“
-</td></tr>
-<tr><th colspan="2">Gruppe 5️⃣ - Yoko-sutemi-waza (橫捨身技)</th></tr>
-<tr><td style="vertical-align: top; text-align: left;">
+  </td>
+</tr>
+<tr>
+  <th style="text-align: left" colspan="2">Gruppe 5️⃣ - Yoko-sutemi-waza (橫捨身技)</th>
+</tr>
+<tr>
+  <td style="vertical-align: top; text-align: left;">
 1. Yoko-gake (横掛) – „Seitliches Einhängen“<br/>
 2. Yoko-guruma (横車 – „Seitrad“<br/>
 3. Uki-waza (浮技) – „Schwebewurf“
-</td></tr></table>
+  </td>
+</tr></table>
 
 ## Einordnung
 
