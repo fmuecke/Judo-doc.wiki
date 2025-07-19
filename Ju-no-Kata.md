@@ -5,18 +5,6 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 
 # Allgemeines
 
-## Einordnung
-
-Die **Ju-no-Kata** ist eine offizielle Kata des Kodokan Judo. Sie ist in drei Gruppen (Sets) zu je fünf Techniken unterteilt. Jede Gruppe folgt einem eigenen **pädagogischen und prinzipiellen Schwerpunkt**, der sich in der Auswahl und Dynamik der Techniken widerspiegelt:
-
-| Gruppe         | Fokus                                                | Bildliche Beschreibung                                 |
-| -------------- | ---------------------------------------------------- | ------------------------------------------------------ |
-| **Dai-ikkyo**  | Frontaler Angriff, Nachgeben, Kontrolle              | *Der Gegner kommt gerade auf dich zu.*                 |
-| **Dai-nikyo**  | Winkel, Rhythmuswechsel, Rotation                    | *Der Angriff ist schräg, versetzt oder komplex.*       |
-| **Dai-sankyo** | Inneres Gleichgewicht, Spiralprinzip, minimale Kraft | *Du führst mit Ruhe und Präsenz – fast ohne Bewegung.* |
-
-Sie vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonische, fließende Bewegungen in Achtsamkeit mit dem Partner – ohne Kraft, aber mit maximaler Wirkung.
-
 ## Übersicht der Techniken
 
 **Dai-ikkyo (1. Gruppe)**
@@ -40,49 +28,124 @@ Sie vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonisc
 4. _Uchi-oroshi (打ち下ろし)_ – Abwärtsschlag  
 5. _Ryogan-tsuki (両眼突き)_ – Stoß gegen beide Augen  
 
+## Einordnung
+
+Die **Ju-no-Kata** ist eine offizielle Kata des Kodokan Judo. Sie ist in drei Gruppen (Sets) zu je fünf Techniken unterteilt. Jede Gruppe folgt einem eigenen **pädagogischen und prinzipiellen Schwerpunkt**, der sich in der Auswahl und Dynamik der Techniken widerspiegelt:
+
+| Gruppe         | Fokus                                                | Bildliche Beschreibung                                 |
+| -------------- | ---------------------------------------------------- | ------------------------------------------------------ |
+| **Dai-ikkyo**  | Frontaler Angriff, Nachgeben, Kontrolle              | *Der Gegner kommt gerade auf dich zu.*                 |
+| **Dai-nikyo**  | Winkel, Rhythmuswechsel, Rotation                    | *Der Angriff ist schräg, versetzt oder komplex.*       |
+| **Dai-sankyo** | Inneres Gleichgewicht, Spiralprinzip, minimale Kraft | *Du führst mit Ruhe und Präsenz – fast ohne Bewegung.* |
+
+Sie vermittelt das Prinzip des Nachgebens als Weg zur Kontrolle, durch harmonische, fließende Bewegungen in Achtsamkeit mit dem Partner – ohne Kraft, aber mit maximaler Wirkung.
+
 ## Grundlegende Prinzipien
 
 Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – also des **Nachgebens, Umlenkens und der Weichheit** – erfahrbar zu machen. Im Gegensatz zu kämpferischen Kata liegt der Fokus hier auf **Körperbeherrschung, Partnerarbeit und innerer Harmonie**.
 
-1. 🌀 **Ju – Nachgeben statt Widerstand**
-   - Das zentrale Prinzip: Stärke wird nicht mit Gegengewalt beantwortet.
-   - Stattdessen wird Kraft **umgelenkt, ausgeglichen oder aufgenommen**.
-   - > *„Softness controls strength“*
+<table border="1" cellspacing="0" cellpadding="8" style="width:100%; table-layout:fixed;">
+  <tr>
+    <th>🌀<br><strong>Ju – Nachgeben statt Widerstand</strong></th>
+    <th>🧘‍<br><strong>Kontrolle über Körper und Geist</strong></th>
+    <th>🤝<br><strong>Harmonie und Zusammenarbeit</strong></th>
+    <th>⚖️<br><strong>Ausbalancieren von Kräften</strong></th>
+    <th>🌀<br><strong>Kreisförmige und spiralförmige Bewegungen</strong></th>
+    <th>🕊️<br><strong>Gewaltfreiheit und Ästhetik</strong></th>
+  </tr>
+  <tr>
+    <td style="vertical-align: top; text-align: left;">
+      Das zentrale Prinzip: Stärke wird nicht mit Gegengewalt beantwortet.<br>
+      Stattdessen wird Kraft <strong>umgelenkt, ausgeglichen oder aufgenommen</strong>.<br>
+      <em>„Softness controls strength“</em>
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Schulung von <strong>Haltung, Gleichgewicht, Atmung, Timing und innerer Ruhe</strong>.<br>
+      Bewegungen sind <strong>bewusst, kontrolliert und fließend</strong>.<br>
+      Förderung von <strong>Achtsamkeit und Körperbewusstsein</strong>.
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Partnerarbeit steht im Vordergrund: <strong>Tori und Uke</strong> müssen im Einklang agieren.<br>
+      Ziel ist <strong>gegenseitiges Verstehen und Respekt</strong>, nicht Konfrontation.<br>
+      <strong>Kooperation statt Wettbewerb</strong>.
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Techniken zeigen, wie gegensätzliche Kräfte <strong>ohne Widerstand</strong> ausgeglichen werden.<br>
+      Betonung von <strong>Gleichgewicht in Bewegung</strong>:<br>
+      – <em>Shizentai</em> (natürliche Haltung)<br>
+      – <em>Kuzushi</em> (Gleichgewichtsstörung)<br>
+      – <em>Tsukuri</em> (Vorbereitung)<br>
+      – <em>Kake</em> (Ausführung)
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Vermeidung von Kraft-gegen-Kraft-Situationen.<br>
+      <strong>Kreis- und Spiralbewegungen</strong> leiten Energie weiter oder um.<br>
+      Unterstützt das Prinzip des <strong>Fließens und Mitnehmens</strong>, nicht des Stoppens.
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Die Kata ist <strong>eine Form der Bewegungskunst</strong>.<br>
+      Bewegungen sollen <strong>weich, harmonisch und schön</strong> sein.<br>
+      Im Vordergrund steht die <strong>ästhetische Darstellung von Prinzipien</strong>, nicht Effektivität im Kampf.
+    </td>
+  </tr>
+</table>
 
-2. 🧘‍ **Kontrolle über Körper und Geist**
-   - Schulung von **Haltung, Gleichgewicht, Atmung, Timing und innerer Ruhe**.
-   - Bewegungen sind **bewusst, kontrolliert und fließend**.
-   - Förderung von **Achtsamkeit und Körperbewusstsein**.
 
-3. 🤝 **Harmonie und Zusammenarbeit**
-   - Partnerarbeit steht im Vordergrund: **Tori und Uke** müssen im Einklang agieren.
-   - Ziel ist **gegenseitiges Verstehen und Respekt**, nicht Konfrontation.
-   - **Kooperation statt Wettbewerb**.
+<table border="1" cellspacing="0" cellpadding="8" style="width:100%; table-layout:fixed;">
+  <tr>
+    <th>🌀<br><strong>Ju – Nachgeben statt Widerstand</strong></th>
+    <th>🧘‍<br><strong>Kontrolle über Körper und Geist</strong></th>
+    <th>🤝<br><strong>Harmonie und Zusammenarbeit</strong></th>
+  </tr>
+  <tr>
+    <td style="vertical-align: top; text-align: left;">
+      Das zentrale Prinzip: Stärke wird nicht mit Gegengewalt beantwortet.<br>
+      Stattdessen wird Kraft <strong>umgelenkt, ausgeglichen oder aufgenommen</strong>.<br>
+      <em>„Softness controls strength“</em>
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Schulung von <strong>Haltung, Gleichgewicht, Atmung, Timing und innerer Ruhe</strong>.<br>
+      Bewegungen sind <strong>bewusst, kontrolliert und fließend</strong>.<br>
+      Förderung von <strong>Achtsamkeit und Körperbewusstsein</strong>.
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Partnerarbeit steht im Vordergrund: <strong>Tori und Uke</strong> müssen im Einklang agieren.<br>
+      Ziel ist <strong>gegenseitiges Verstehen und Respekt</strong>, nicht Konfrontation.<br>
+      <strong>Kooperation statt Wettbewerb</strong>.
+    </td>
+  </tr>
+  <tr>
+    <th>⚖️<br><strong>Ausbalancieren von Kräften</strong></th>
+    <th>🌀<br><strong>Kreisförmige und spiralförmige Bewegungen</strong></th>
+    <th>🕊️<br><strong>Gewaltfreiheit und Ästhetik</strong></th>
+  </tr>
+  <tr>
+    <td style="vertical-align: top; text-align: left;">
+      Techniken zeigen, wie gegensätzliche Kräfte <strong>ohne Widerstand</strong> ausgeglichen werden.<br>
+      Betonung von <strong>Gleichgewicht in Bewegung</strong>:<br>
+      – <em>Shizentai</em> (natürliche Haltung)<br>
+      – <em>Kuzushi</em> (Gleichgewichtsstörung)<br>
+      – <em>Tsukuri</em> (Vorbereitung)<br>
+      – <em>Kake</em> (Ausführung)
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Vermeidung von Kraft-gegen-Kraft-Situationen.<br>
+      <strong>Kreis- und Spiralbewegungen</strong> leiten Energie weiter oder um.<br>
+      Unterstützt das Prinzip des <strong>Fließens und Mitnehmens</strong>, nicht des Stoppens.
+    </td>
+    <td style="vertical-align: top; text-align: left;">
+      Die Kata ist <strong>eine Form der Bewegungskunst</strong>.<br>
+      Bewegungen sollen <strong>weich, harmonisch und schön</strong> sein.<br>
+      Im Vordergrund steht die <strong>ästhetische Darstellung von Prinzipien</strong>, nicht Effektivität im Kampf.
+    </td>
+  </tr>
+</table>
 
-4. ⚖️ **Ausbalancieren von Kräften**
-   - Techniken zeigen, wie gegensätzliche Kräfte **ohne Widerstand** ausgeglichen werden.
-   - Betonung von **Gleichgewicht in Bewegung**:
-     - *Shizentai* (natürliche Haltung)
-     - *Kuzushi* (Gleichgewichtsstörung)
-     - *Tsukuri* (Vorbereitung)
-     - *Kake* (Ausführung)
-
-5. 🌀 **Kreisförmige und spiralförmige Bewegungen**
-   - Vermeidung von Kraft-gegen-Kraft-Situationen.
-   - **Kreis- und Spiralbewegungen** leiten Energie weiter oder um.
-   - Unterstützt das Prinzip des **Fließens und Mitnehmens**, nicht des Stoppens.
-
-6. 🕊️ **Gewaltfreiheit und Ästhetik**
-   - Die Kata ist **eine Form der Bewegungskunst**.
-   - Bewegungen sollen **weich, harmonisch und schön** sein.
-   - Im Vordergrund steht die **ästhetische Darstellung von Prinzipien**, nicht Effektivität im Kampf.
 
 
-# Ausführung
+# 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
 
-## 1️⃣ **Dai-ikkyo (Erste Gruppe) – „Direkte Angriffe meistern“**
-
-**Schwerpunkte:***
+**Schwerpunkte:**
 - **Frontalangriffe** (Stoß, Druck, Griff)
 - Umgang mit **klar erkennbaren, linearen Kräften**
 - **Grundprinzipien des Nachgebens**, Ausweichen, Kontrolle
@@ -90,8 +153,7 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
 > *„Was tust du, wenn jemand auf dich zukommt oder dich direkt packt?“*
 > Lernen, **ruhig zu bleiben**, **nachzugeben** und **die Kraft umzulenken**.
 
-
-### 🥋 1. Tsuki-dashi
+## 🥋 1. Tsuki-dashi
 (突き出し – „Stoß nach vorne“)
 
 **🎯 Prinzip:**
@@ -119,7 +181,7 @@ Vermeidung eines direkten Frontalangriffs durch **Nachgeben**, **Umlenkung** und
 - **Mairi klar sichtbar**
 
 
-### 🥋 2. Kata-oshi
+## 🥋 2. Kata-oshi
 (肩押し – „Schulterdrücken“)
 
 **🎯 Prinzip:**
@@ -143,7 +205,7 @@ Ein von hinten ausgehender Druck wird **nicht blockiert**, sondern durch **Körp
 - Mairi klar sichtbar
 
 
-### 🥋 3. Ryote-dori 
+## 🥋 3. Ryote-dori 
 (両手取 – „Beidseitiges Handgreifen“)
 
 **🎯 Prinzip:**
@@ -167,7 +229,7 @@ Ein beidhändiger Griff wird durch **Zentrumsarbeit** und **Rotation** aufgelös
 - Mairi klar und pünktlich
 
 
-### 🥋 4. Kata-mawashi 
+## 🥋 4. Kata-mawashi 
 (肩回し – „Schulterdrehen“)
 
 **🎯 Prinzip:**
@@ -192,7 +254,7 @@ Demonstration kontrollierter Rotation – Uke nutzt gleichzeitig **Zug und Druck
 - Kein Wurf, aber klare Kontrolle sichtbar
 
 
-### 🥋 5. Ago-oshi 
+## 🥋 5. Ago-oshi 
 (顎押し – „Kinnschieben“)
 
 **🎯 Prinzip:**
@@ -216,20 +278,19 @@ Ein Angriff auf das Kinn wird durch **Seitendrehung**, **Griffumlenkung** und **
 - Mairi korrekt
 
 
-### Reflektion der Prinzipien
+## Anwendung der Prinzipien
 
 | Prinzip                | Anwendung in Dai-ikkyo                                      |
 |------------------------|-------------------------------------------------------------|
-| **Ju (Nachgeben)**     | Weiches Ausweichen und Umlenken statt Blockieren           |
+| **Ju (Nachgeben)**     | Weiches Ausweichen und Umlenken statt Blockieren            |
 | **Kuzushi (Balance)**  | Gleichgewichtsstörung ohne Kraft, durch Körperführung       |
 | **Tai-sabaki**         | Körperschonende Schritt- und Drehbewegungen                 |
 | **Zanshin**            | Achtsamkeit und Verbindung nach der Technik                 |
 | **Harmonie (Nagare)**  | Fließende Bewegungen im Gleichklang mit Uke                 |
-| **Kontrolle statt Kraft** | Führung durch Griffe, Körperschwerpunkt, Timing         |
+| **Kontrolle statt Kraft** | Führung durch Griffe, Körperschwerpunkt, Timing          |
 
----
 
-## 2️⃣ Dai-nikyo (Zweite Gruppe)
+# 2️⃣ Dai-nikyo (Zweite Gruppe)
 
 **Schwerpunkte:**
 - **Schräg geführte Angriffe**, Schnitte, diagonale Kraft, komplexere Winkel
@@ -240,7 +301,7 @@ Ein Angriff auf das Kinn wird durch **Seitendrehung**, **Griffumlenkung** und **
 > Lernen, sich in **kreisenden Mustern** zu bewegen, **Körperachsen zu nutzen**, und **zwischen Angriff und Konter zu fließen**.
 
 
-### 🥋 1. Kiri-oroshi 
+## 🥋 1. Kiri-oroshi 
 (切り下ろし – „Abwärtsschneiden“)
 
 **🎯 Prinzip:**
@@ -264,7 +325,7 @@ Ein vertikal geführter Angriff wird durch **Zurückweichen**, **Griffkontrolle*
 - Kontrolle in stabiler Endposition
 - Mairi durch Uke klar sichtbar
 
-### 🥋 2. Ryokata-oshi 
+## 🥋 2. Ryokata-oshi 
 (両肩押し – „Beidseitiges Schulterdrücken“)
 
 **🎯 Prinzip:**
@@ -286,7 +347,7 @@ Ein von hinten kommender beidseitiger Druck auf die Schultern wird durch **stabi
 - Mairi nicht zu früh
 - Klarer Abschluss mit Verbindung
 
-### 🥋 3. Naname-uchi 
+## 🥋 3. Naname-uchi 
 (斜め打ち – „Schräger Schlag“)
 
 **🎯 Prinzip:**
@@ -308,7 +369,7 @@ Ein **diagonal geführter Angriff** wird durch **kreisförmige Bewegung**, **Tai
 - Klarer Abschluss mit Körperspannung
 
 
-### 🥋 4. Katate-dori 
+## 🥋 4. Katate-dori 
 (片手取 – „Einseitiges Handgreifen“)
 
 **🎯 Prinzip:**
@@ -328,7 +389,7 @@ Ein einhändiger Griff wird durch **Drehung**, **Zug** und **Achsenkontrolle** n
 - Uke zeigt Körperspannung und Streckung
 
 
-### 🥋 5. Katate-age 
+## 🥋 5. Katate-age 
 (片手上げ – „Einseitiges Heben“)
 
 **🎯 Prinzip:**
@@ -348,7 +409,7 @@ Ein einseitiger Druck wird **nach oben gelenkt**, wodurch Uke aus dem Gleichgewi
 - Kontrolle in natürlicher Bewegung
 - Mairi durch Körpersprache oder Tippen
 
-### Reflektion der Prinzipien
+## Anwendung der Prinzipien
 
 | Prinzip                  | Anwendung in Dai-nikyo                                                              |
 |--------------------------|-------------------------------------------------------------------------------------|
@@ -359,9 +420,9 @@ Ein einseitiger Druck wird **nach oben gelenkt**, wodurch Uke aus dem Gleichgewi
 | **Konterverhalten Uke**   | Uke agiert aktiver, z. B. mit Griffen, Schlägen oder Druck – keine bloße Vorlage      |
 | **Verbundene Reaktion**   | Angriff und Reaktion wirken wie eine organische Einheit, nicht wie Einzelschritte     |
 
----
 
-## 3️⃣ Dai-sankyo (Dritte Gruppe)
+
+# 3️⃣ Dai-sankyo (Dritte Gruppe)
 
 **Schwerpunkte:**
 - **Fortgeschrittene (innere) Kontrolle ohne sichtbare Gewalt**
@@ -372,7 +433,7 @@ Ein einseitiger Druck wird **nach oben gelenkt**, wodurch Uke aus dem Gleichgewi
 > Lernen, mit **minimaler Energie maximale Wirkung** zu erzielen – fast **meditative Bewegungsqualität**.
 
 
-### 🥋 1. Obi-tori 
+## 🥋 1. Obi-tori 
 (帯取り – „Gürtelfassen“)
 
 **🎯 Prinzip:**
@@ -392,7 +453,7 @@ Ein Angriff auf das Zentrum (Gürtel) wird durch **Drehung**, **Verlagerung** un
 - Uke bleibt aktiv, nicht passiv
 
 
-### 🥋 2. Mune-oshi 
+## 🥋 2. Mune-oshi 
 (胸押し – „Brustdrücken“)
 
 **🎯 Prinzip:**
@@ -410,7 +471,7 @@ Ein Druck auf den Oberkörper wird durch **Verlagerung** und **Rotation** gebroc
 - Mairi klar
 
 
-### 🥋 3. Tsuki-age 
+## 🥋 3. Tsuki-age 
 (突き上げ – „Stoß nach oben“)
 
 **🎯 Prinzip:**
@@ -427,7 +488,7 @@ Ein aufwärts gerichteter Stoß (z. B. Richtung Kinn) wird durch **Zurückweic
 - Kontrolle spiralig, nicht blockend
 - Abschluss stabil
 
-### 🥋 4. Uchi-oroshi 
+## 🥋 4. Uchi-oroshi 
 (打ち下ろし – „Abwärtsschlag“)
 
 **🎯 Prinzip:**
@@ -445,7 +506,7 @@ Ein **Schlag von oben** wird weich zur Seite geleitet und durch **Drehung des K�
 - Abschluss mit Körperspannung
 
 
-### 🥋 5. Ryogan-tsuki 
+## 🥋 5. Ryogan-tsuki 
 (両眼突き – „Stoß gegen beide Augen“)
 
 **🎯 Prinzip:**
@@ -463,7 +524,7 @@ Ein Doppelangriff wird durch **Zentrierung, Drehung und innere Ruhe** abgeleitet
 - Kontrolle mit minimaler Kraft
 - Abschluss stabil & zentriert
 
-### Reflektion der Prinzipien
+## Anwendung der Prinzipien
 
 | Prinzip                   | Anwendung in Dai-sankyo                                                             |
 |---------------------------|--------------------------------------------------------------------------------------|
@@ -474,9 +535,8 @@ Ein Doppelangriff wird durch **Zentrierung, Drehung und innere Ruhe** abgeleitet
 | **Ruhe & Klarheit**        | Bewegungen sind klar, ruhig, fast meditativ – kein hektisches oder aggressives Verhalten |
 | **Maximale Kontrolle**     | Ziel ist vollständige Kontrolle des Partners – ohne ihn zu blockieren oder zu drücken |
 
----
 
-# 📚 Quellen
+# Quellen
 
 Diese Ausarbeitung basiert auf den offiziellen Vorgaben und Referenzmaterialien zu den Kodokan-Kata, insbesondere:
 
