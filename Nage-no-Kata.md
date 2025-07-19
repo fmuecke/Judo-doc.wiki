@@ -1,15 +1,27 @@
+<big>
+
+# ***Nage-no-Kata*** 投の形 -  „Form der Würfe“
+
+</big>
+
 Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 <small>Basierend auf: Kodokan Kata Textbook (2014), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024)</small>
 
-# Einleitung
+# Allgemeines
 
 Die **Nage-no-Kata** (形 der Würfe) ist eine der traditionellen Kodokan-Kata des Judo und dient dem **systematischen Studium der Prinzipien des Werfens**.  
-Sie demonstriert exemplarisch **fünf Gruppen von Wurftechniken** mit je drei Techniken – geordnet nach dem jeweils dominanten Wirkmechanismus: Hände, Hüfte, Beine, Rücklage oder Seitenlage.
+Sie demonstriert exemplarisch **fünf Gruppen von Wurftechniken** mit je drei Techniken – geordnet nach dem jeweils dominanten Wirkarten: Hände, Hüfte, Beine, Rücklage oder Seitenlage.
+
+- _Te-waza_ (手技) - Handtechniken
+- _Koshi-waza_ (腰技) - Hüfttechniken
+- _Ashi-waza_ (足技) - Fußtechniken
+- _Ma-sutemi-waza_ (真捨身技) - gerade Opfertechniken nach hinten
+- _Yoko-sutemi-waza_ (橫捨身技) - seitliche Opfertechniken
+
+Jede dieser 15 Techniken wird auf beiden Seiten in der angegebenen Reihenfolge ausgeführt, sowohl rechts als auch links. 
 
 Zweck der Kata ist es, ein **tiefes Verständnis für Kuzushi (Gleichgewichtsbrechung), Tsukuri (Vorbereitung) und Kake (Ausführung)** zu entwickeln – sowie **Timing, Distanz, Körperkontrolle und Harmonie mit dem Partner (Uke)** zu schulen.  
 Die Nage-no-Kata ist ein **zentraler Bestandteil der Dan-Prüfungen** und bildet das technische Fundament des Wurfteils im Judo.
-
-<div style="break-after:page"></div>
 
 # Gruppe 1️⃣: Te-waza (Handtechniken)
 
@@ -18,7 +30,7 @@ Diese erste Gruppe demonstriert drei Wurftechniken, bei denen die Hauptarbeit du
 
 ## 🥋 1. Uki-otoshi
 
-浮落 – „Fallzug“
+(浮落 – „Fallzug“)
 
 **🎯 Wirkprinzip:**  
 Uke verliert durch eigenes Vorwärtsmoment das Gleichgewicht – Tori nutzt den Impuls durch Zug und Nachgeben zur Kontrolle.
@@ -42,7 +54,7 @@ Uke verliert durch eigenes Vorwärtsmoment das Gleichgewicht – Tori nutzt den 
 
 ## 🥋 2. Seoi-nage
 
-背負投 – „Schulterwurf“
+(背負投 – „Schulterwurf“)
 
 **🎯 Wirkprinzip:**  
 Ein Angriff wird durch Körperdrehung und Rückenkontakt aufgenommen und über eine stabile Achse geworfen.
@@ -65,7 +77,7 @@ Ein Angriff wird durch Körperdrehung und Rückenkontakt aufgenommen und über e
 
 ## 🥋 3. Kata-guruma
 
-肩車 – „Schulterrad“
+(肩車 – „Schulterrad“)
 
  **🎯 Wirkprinzip:**  
 Tori nutzt das eigene Zentrum und Beinkraft, um Uke über die Schulterachse diagonal zu heben und zu führen.
@@ -85,7 +97,6 @@ Tori nutzt das eigene Zentrum und Beinkraft, um Uke über die Schulterachse diag
 - Sauberer Wurfbogen  
 - Beide Seiten gleichwertig
 
-<div style="break-after:page"></div>
 
 # Gruppe 2️⃣: Koshi-waza (Hüfttechniken)
 
@@ -170,8 +181,6 @@ Der Wurf kombiniert das aktive Heben („Tsuri“) mit dem tiefen Eintritt und P
 - Seitenwechsel technisch identisch und flüssig
 
 
-<div style="break-after:page"></div>
-
 # Gruppe 3️⃣: Ashi-waza (Fußtechniken)
 
 Diese Gruppe zeigt **Fuß- und Beintechniken**, bei denen Tori Ukes Bewegung durch **Blockieren, Fegen oder Heben mit dem Bein** aus dem Gleichgewicht bringt. Entscheidend ist das präzise **Timing**, da viele Techniken im Moment des **Umschreitens oder Abstützens von Uke** ansetzen.
@@ -251,7 +260,6 @@ Tori erzeugt Hebelwirkung durch Einhaken und Anheben von Ukes Bein mit dem gestr
 - Uke wird **in einem bogenförmigen Fall** geworfen, nicht abrupt  
 - Beide Seiten gleichwertig und kraftfrei ausgeführt
 
-<div style="break-after:page"></div>
 
 # Gruppe 4️⃣: Ma-sutemi-waza (Rückwärts-Opfertechniken)
 
@@ -329,8 +337,6 @@ Ein Spiralwurf über die Ecke, bei dem Tori Ukes Gleichgewicht diagonal bricht u
 - Griffarbeit unterstützt die Rotationsrichtung  
 - Uke folgt der Bewegung mit Körperspannung  
 - Beide Seiten gleichwertig und kontrolliert
-
-<div style="break-after:page"></div>
 
 # Gruppe 5️⃣: Yoko-sutemi-waza (Seitliche Opfertechniken)
 
@@ -415,7 +421,7 @@ Ein Wurf aus dem Gleichgewicht durch **scheinbare Schwebe- und Kippbewegung** �
 - Beide Seiten gleichwertig
 
 
-# 📚 Quellen
+# Quellen
 
 Diese Ausarbeitung basiert auf den offiziellen Vorgaben und Referenzmaterialien zu den Kodokan-Kata, insbesondere:
 

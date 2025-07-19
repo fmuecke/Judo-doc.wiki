@@ -1,4 +1,8 @@
-***Ju-no-Kata (柔の形 – „Form der Sanftheit“)***
+<big>
+
+# ***Ju-no-Kata*** 柔の形 – „Form der Sanftheit“
+
+</big>
 
 Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 <small>Basierend auf: Kodokan Kata Textbook (2015), IJF Evaluation Guidelines (2019), DJB Kata-Regelwerk (2024)</small>
@@ -75,7 +79,7 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
       Techniken zeigen, wie gegensätzliche Kräfte <strong>ohne Widerstand</strong> ausgeglichen werden.<br>
       Betonung von <strong>Gleichgewicht in Bewegung</strong>:<br>
       – <em>Shizentai</em> (natürliche Haltung)<br>
-      – <em>Kuzushi</em> (Gleichgewichtsstörung)<br>
+      – <em>Kuzushi</em> (Gleichgewichtsbruch)<br>
       – <em>Tsukuri</em> (Vorbereitung)<br>
       – <em>Kake</em> (Ausführung)<br>
     </td>
@@ -97,7 +101,7 @@ Als offizielle Kata des Kodokan dient sie dazu, das Prinzip des „Ju“ – als
 Nach der Kontrolle oder Wirkung der Technik streben beide Partner sichtbar in den Shizen-tai zurück – als Ausdruck von Gleichgewicht und innerer Ruhe.
 
 
-# 1️⃣ **Dai-ikkyo (Erste Gruppe)**
+# 1️⃣ Dai-ikkyo (Erste Gruppe)
 
 **Schwerpunkte:**
 - **Gerade Angriffe** (Stoß, Druck, Griff)
@@ -237,7 +241,7 @@ Ein Angriff auf das Kinn wird durch **Seitendrehung**, **Griffumlenkung** und **
 | Prinzip                | Anwendung in Dai-ikkyo                                      |
 |------------------------|-------------------------------------------------------------|
 | **Ju (Nachgeben)**     | Weiches Ausweichen und Umlenken statt Blockieren            |
-| **Kuzushi (Balance)**  | Gleichgewichtsstörung ohne Kraft, durch Körperführung       |
+| **Kuzushi (Balance)**  | Gleichgewichtsbruch ohne Kraft, durch Körperführung       |
 | **Tai-sabaki**         | Körperschonende Schritt- und Drehbewegungen                 |
 | **Zanshin**            | Achtsamkeit und Verbindung nach der Technik                 |
 | **Harmonie (Nagare)**  | Fließende Bewegungen im Gleichklang mit Uke                 |
