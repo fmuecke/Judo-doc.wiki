@@ -9,6 +9,39 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 
 # Allgemeines
 
+## Übersicht der Techniken
+
+<table style="text-align: left">
+<tr><th >Gruppe 1️⃣ - Te-waza (手技) </th><th>Gruppe 2️⃣ - Koshi-waza (腰技)</th></tr>
+<tr><td style="vertical-align: top; text-align: left;">
+1. Uki-otoshi (浮落) – „Fallzug“<br/>
+2. Seoi-nage (背負投) – „Schulterwurf“<br/>
+3. Kata-guruma (肩車) – „Schulterrad“
+</td>
+<td style="vertical-align: top; text-align: left;">
+1. Uki-goshi (浮腰) – „Hüftschwung“<br/>
+2. Harai-goshi (払腰) – „Hüftfeger“<br/>
+3. Tsurikomi-goshi (釣込腰) – „Hüftwurf mit Hebezug“
+</td></tr>
+<tr><th>Gruppe 3️⃣ - Ashi-waza (足技)</th><th>Gruppe 4️⃣ - Ma-sutemi-waza (真捨身技)</th></tr>
+<tr><td style="vertical-align: top; text-align: left;">
+1. Okuri-ashi-barai (送足払) – „gleitender Fußfeger“</br>
+2. Sasae-tsurikomi-ashi (支釣込足) – „Hebezug-Fußstoppen“</br>
+3. Uchi-mata (内股) – „Innerer Schenkelwurf“
+</td><td style="vertical-align: top; text-align: left;">
+1. Tomoe-nage (巴投) – „Kreiswurf“<br/>
+2. Ura-nage (裏投) – „Rückwurf“<br/>
+3 Sumi-gaeshi (隅返) – „Eckendrehwurf“
+</td></tr>
+<tr><th colspan="2">Gruppe 5️⃣ - Yoko-sutemi-waza (橫捨身技)</th></tr>
+<tr><td style="vertical-align: top; text-align: left;">
+1. Yoko-gake (横掛) – „Seitliches Einhängen“<br/>
+2. Yoko-guruma (横車 – „Seitrad“<br/>
+3. Uki-waza (浮技) – „Schwebewurf“
+</td></tr></table>
+
+## Einordnung
+
 Die **Nage-no-Kata** (形 der Würfe) ist eine der traditionellen Kodokan-Kata des Judo und dient dem **systematischen Studium der Prinzipien des Werfens**.  
 Sie demonstriert exemplarisch **fünf Gruppen von Wurftechniken** mit je drei Techniken – geordnet nach dem jeweils dominanten Wirkarten: Hände, Hüfte, Beine, Rücklage oder Seitenlage.
 
@@ -110,7 +143,6 @@ Diese Gruppe demonstriert **Hüftwürfe**, bei denen Tori Uke **nahe an sich her
 - Enge Positionierung = Voraussetzung für effektiven Wurf
 
 
-
 ## 🥋 1. Uki-goshi 
 (浮腰 – „Hüftschwung“)
 
@@ -160,7 +192,7 @@ Tori verbindet Hüftrotation mit einem kraftvollen Feger, wobei Uke durch Zug, D
 
 
 ## 🥋 3. Tsurikomi-goshi 
-(釣込腰 – „Hüftwurf mit Zug und Heben“)
+(釣込腰 – „Hüftwurf mit Hebezug“)
 
 **🎯 Wirkprinzip:**  
 Der Wurf kombiniert das aktive Heben („Tsuri“) mit dem tiefen Eintritt und Platzieren von Uke auf Toris Hüfte („Komi“). Die Bewegung ist rund, kontrolliert und kraftsparend durch Ausnutzung des Zentrums.
@@ -376,7 +408,7 @@ Ein seitlicher Opferwurf durch Blockieren von Ukes Bein kombiniert mit einem dia
 
 
 ## 🥋 2. Yoko-guruma 
-(横車 – „Seitenrad“)
+(横車 – „Seitrad“)
 
 **🎯 Wirkprinzip:**  
 Ein **radartiger Wurf**, bei dem Tori Uke über ein seitlich gelegtes Bein nach außen dreht – Rotation entsteht um eine seitliche Achse, die durch Toris Körper gebildet wird.
