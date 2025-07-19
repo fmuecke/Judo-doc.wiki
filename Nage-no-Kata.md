@@ -25,8 +25,8 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 </td></tr>
 <tr><th>Gruppe 3️⃣ - Ashi-waza (足技)</th><th>Gruppe 4️⃣ - Ma-sutemi-waza (真捨身技)</th></tr>
 <tr><td style="vertical-align: top; text-align: left;">
-1. Okuri-ashi-barai (送足払) – „gleitender Fußfeger“</br>
-2. Sasae-tsurikomi-ashi (支釣込足) – „Hebezug-Fußstoppen“</br>
+1. Okuri-ashi-barai (送足払) – „gleitender Fußfeger“<br/>
+2. Sasae-tsurikomi-ashi (支釣込足) – „Hebezug-Fußstoppen“<br/>
 3. Uchi-mata (内股) – „Innerer Schenkelwurf“
 </td><td style="vertical-align: top; text-align: left;">
 1. Tomoe-nage (巴投) – „Kreiswurf“<br/>
