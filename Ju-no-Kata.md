@@ -19,11 +19,11 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 5. _Ago-oshi (顎押し)_ – Kinnschieben  
 
 **Dai-nikyo (2. Gruppe)**
-1. Kiri-oroshi (切り下ろし)_ – Abwärtsschneiden  
-2. Ryokata-oshi (両肩押し)_ – Beidseitiges Schulterdrücken  
-3. Naname-uchi (斜め打ち)_ – Schräger Schlag  
-4. Katate-dori (片手取)_ – Einseitiges Handgreifen  
-5. Katate-age (片手上げ)_ – Einseitiges Heben  
+1. _Kiri-oroshi (切り下ろし)_ – Abwärtsschneiden  
+2. _Ryokata-oshi (両肩押し)_ – Beidseitiges Schulterdrücken  
+3. _Naname-uchi (斜め打ち)_ – Schräger Schlag  
+4. _Katate-dori (片手取)_ – Einseitiges Handgreifen  
+5. _Katate-age (片手上げ)_ – Einseitiges Heben  
 
 **Dai-sankyo (3. Gruppe)**
 1. _Obi-tori (帯取り)_ – Gürtelfassen  

@@ -41,7 +41,7 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
   <td style="vertical-align: top; text-align: left;">
 1. Tomoe-nage (巴投) – „Kreiswurf“<br/>
 2. Ura-nage (裏投) – „Rückwurf“<br/>
-3 Sumi-gaeshi (隅返) – „Eckendrehwurf“
+3. Sumi-gaeshi (隅返) – „Eckendrehwurf“
   </td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@ Skript zur Danvorbereitung. Florian Mücke, Juli 2025.<br/>
 <tr>
   <td style="vertical-align: top; text-align: left;">
 1. Yoko-gake (横掛) – „Seitliches Einhängen“<br/>
-2. Yoko-guruma (横車 – „Seitrad“<br/>
+2. Yoko-guruma (横車) – „Seitrad“<br/>
 3. Uki-waza (浮技) – „Schwebewurf“
   </td>
 </tr></table>
@@ -475,10 +475,10 @@ Diese Ausarbeitung basiert auf den offiziellen Vorgaben und Referenzmaterialien 
 - **Kodokan Judo Institute**: *Nage-no-Kata – Kodokan Kata Textbook*, Second Edition, 2015  
   ISBN: 978-4-9905844-1-2
 
-- **International Judo Federation (IJF)**: *Kata Evaluation Criteria*, Stand Januar 2019  
+- **International Judo Federation (IJF)**: *Kata Evaluation Criteria*, Stand Januar 2025  
   [www.ijf.org](https://www.ijf.org)
 
-- **Deutscher Judo-Bund e. V. (DJB)**: *Regelwerk Kata-Wettbewerbe*, Ausgabe 2024  
+- **Deutscher Judo-Bund e.V. (DJB)**: *Regelwerk Kata-Wettbewerbe*, Ausgabe 2024  
   [www.judobund.de](https://www.judobund.de)
 
 Florian Mücke, Juli 2025
